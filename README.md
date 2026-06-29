@@ -14,25 +14,13 @@ Outside of game development, I enjoy DSA, hackathons, and exploring new technolo
 
 I like understanding how things work rather than simply using them.
 
-## 🚀 Current Mission
+## currently
 
-```text
-Physics-Based Delivery Game
+🚗 building a physics-based delivery game in unreal engine 5
 
-Vehicle Movement   ██████████
+📚 studying software engineering & dsa
 
-Acceleration       ██████████
-
-Braking            ████████░░
-
-Steering           █████████░
-
-Suspension         ░░░░░░░░░░
-
-Cargo Physics      ░░░░░░░░░░
-
-AI                 ░░░░░░░░░░
-```
+☕ surviving on caffeine and curiosity
 
 ## 🛠 Tech Stack
 

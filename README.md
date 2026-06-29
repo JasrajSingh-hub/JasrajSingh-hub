@@ -1,8 +1,6 @@
-══════════════════════════════
-
-BUILD • BREAK • LEARN • REPEAT
-
-══════════════════════════════
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JasrajSingh-hub/JasrajSingh-hub/main/asset/banner.svg" width="100%" />
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=8B5CF6"/>
 

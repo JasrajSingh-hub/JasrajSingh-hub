@@ -1,0 +1,211 @@
+<svg width="1400" height="430" viewBox="0 0 1400 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Zoro-inspired palette: black / forest green / emerald / steel -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030504"/>
+      <stop offset="0.50" stop-color="#07120D"/>
+      <stop offset="1" stop-color="#020403"/>
+    </linearGradient>
+
+    <linearGradient id="glow" x1="150" y1="60" x2="1250" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00A86B" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#16A34A" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#CBD5D1"/>
+      <stop offset="0.5" stop-color="#64746D"/>
+      <stop offset="1" stop-color="#E5E7EB"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <filter id="greenGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#183027" stroke-opacity="0.30"/>
+    </pattern>
+
+    <style>
+      .ui { font-family: Inter, Segoe UI, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, monospace; }
+      .small { font-size: 14px; }
+      .code { font-size: 18px; }
+    </style>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1400" height="430" rx="22" fill="#030504"/>
+  <rect x="14" y="14" width="1372" height="402" rx="18" fill="url(#bg)" stroke="#1C2F28" stroke-width="1.5"/>
+  <rect x="14" y="14" width="1372" height="402" rx="18" fill="url(#grid)"/>
+
+  <!-- Ambient emerald glow -->
+  <ellipse cx="1050" cy="210" rx="430" ry="230" fill="url(#glow)"/>
+
+  <!-- Three diagonal slash motif -->
+  <g opacity="0.16" stroke="#22C55E" stroke-width="3" stroke-linecap="round" filter="url(#greenGlow)">
+    <path d="M1170 95L1285 40"/>
+    <path d="M1188 122L1303 67"/>
+    <path d="M1206 149L1321 94"/>
+  </g>
+
+  <!-- Window chrome -->
+  <rect x="14" y="14" width="1372" height="48" rx="18" fill="#08100C"/>
+  <rect x="14" y="44" width="1372" height="18" fill="#08100C"/>
+
+  <circle cx="38" cy="38" r="6" fill="#7F1D1D"/>
+  <circle cx="60" cy="38" r="6" fill="#A16207"/>
+  <circle cx="82" cy="38" r="6" fill="#166534"/>
+
+  <text x="112" y="43" class="ui small" fill="#7F9188">Jasraj — README.md</text>
+
+  <!-- Active tab -->
+  <rect x="230" y="14" width="180" height="48" rx="8" fill="#0C1712"/>
+  <rect x="230" y="58" width="180" height="2" fill="#16A34A"/>
+  <circle cx="250" cy="38" r="5" fill="#22C55E"/>
+  <text x="264" y="43" class="ui small" fill="#D1D5DB">README.md</text>
+  <text x="384" y="43" class="ui small" fill="#64746D">×</text>
+
+  <!-- Sidebar -->
+  <rect x="15" y="62" width="205" height="352" fill="#050B08" stroke="#102018"/>
+  <text x="34" y="88" class="ui small" font-weight="700" letter-spacing="1.2" fill="#62756C">EXPLORER</text>
+
+  <text x="35" y="120" class="mono small" fill="#22C55E">▼</text>
+  <text x="52" y="120" class="mono small" fill="#D1D5DB">portfolio/</text>
+
+  <text x="56" y="148" class="mono small" fill="#40544B">├──</text>
+  <text x="94" y="148" class="mono small" fill="#A7C2B6">about.md</text>
+
+  <text x="56" y="174" class="mono small" fill="#40544B">├──</text>
+  <text x="94" y="174" class="mono small" fill="#A7C2B6">projects/</text>
+
+  <text x="56" y="200" class="mono small" fill="#40544B">│   ├──</text>
+  <text x="118" y="200" class="mono small" fill="#34D399">medisign</text>
+
+  <text x="56" y="226" class="mono small" fill="#40544B">│   ├──</text>
+  <text x="118" y="226" class="mono small" fill="#34D399">delivery-game</text>
+
+  <text x="56" y="252" class="mono small" fill="#40544B">│   └──</text>
+  <text x="118" y="252" class="mono small" fill="#34D399">vitalguard</text>
+
+  <text x="56" y="278" class="mono small" fill="#40544B">├──</text>
+  <text x="94" y="278" class="mono small" fill="#A7C2B6">stack.md</text>
+
+  <text x="56" y="304" class="mono small" fill="#40544B">└──</text>
+  <text x="94" y="304" class="mono small" fill="#A7C2B6">contact.md</text>
+
+  <!-- Small sword icon -->
+  <g transform="translate(30 352) rotate(-18)">
+    <rect x="0" y="0" width="4" height="45" rx="2" fill="url(#steel)"/>
+    <path d="M-7 7H11" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-2 45L7 45" stroke="#7C2D12" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="50" y="380" class="ui small" fill="#465950">green room: online</text>
+
+  <!-- Main editor -->
+  <rect x="220" y="62" width="1166" height="322" fill="#07100C"/>
+  <rect x="220" y="62" width="64" height="322" fill="#050A07"/>
+
+  <!-- Line numbers -->
+  <g class="mono small" fill="#33483E">
+    <text x="248" y="101">01</text>
+    <text x="248" y="128">02</text>
+    <text x="248" y="155">03</text>
+    <text x="248" y="182">04</text>
+    <text x="248" y="209">05</text>
+    <text x="248" y="236">06</text>
+    <text x="248" y="263">07</text>
+    <text x="248" y="290">08</text>
+    <text x="248" y="317">09</text>
+    <text x="248" y="344">10</text>
+  </g>
+
+  <!-- Code -->
+  <text x="306" y="101" class="mono code">
+    <tspan fill="#C084FC">const</tspan>
+    <tspan fill="#E2E8E5"> developer </tspan>
+    <tspan fill="#34D399">=</tspan>
+    <tspan fill="#E2E8E5"> {</tspan>
+  </text>
+
+  <text x="334" y="128" class="mono code">
+    <tspan fill="#86EFAC">name</tspan>
+    <tspan fill="#CBD5D1">: </tspan>
+    <tspan fill="#A7F3D0">"Jasraj Singh"</tspan>
+    <tspan fill="#E2E8E5">,</tspan>
+  </text>
+
+  <text x="334" y="155" class="mono code">
+    <tspan fill="#86EFAC">role</tspan>
+    <tspan fill="#CBD5D1">: </tspan>
+    <tspan fill="#A7F3D0">"CSE + Developer"</tspan>
+    <tspan fill="#E2E8E5">,</tspan>
+  </text>
+
+  <text x="334" y="182" class="mono code">
+    <tspan fill="#86EFAC">focus</tspan>
+    <tspan fill="#CBD5D1">: [</tspan>
+    <tspan fill="#A7F3D0">"AI"</tspan>
+    <tspan fill="#CBD5D1">, </tspan>
+    <tspan fill="#A7F3D0">"C++"</tspan>
+    <tspan fill="#CBD5D1">, </tspan>
+    <tspan fill="#A7F3D0">"Unreal"</tspan>
+    <tspan fill="#CBD5D1">],</tspan>
+  </text>
+
+  <text x="334" y="209" class="mono code">
+    <tspan fill="#86EFAC">building</tspan>
+    <tspan fill="#CBD5D1">: [</tspan>
+  </text>
+
+  <text x="360" y="236" class="mono code">
+    <tspan fill="#A7F3D0">"AI systems"</tspan>
+    <tspan fill="#E2E8E5">,</tspan>
+  </text>
+
+  <text x="360" y="263" class="mono code">
+    <tspan fill="#A7F3D0">"gameplay systems"</tspan>
+    <tspan fill="#E2E8E5">,</tspan>
+  </text>
+
+  <text x="360" y="290" class="mono code">
+    <tspan fill="#A7F3D0">"software projects"</tspan>
+  </text>
+
+  <text x="334" y="317" class="mono code">
+    <tspan fill="#CBD5D1">],</tspan>
+  </text>
+
+  <text x="334" y="344" class="mono code">
+    <tspan fill="#86EFAC">status</tspan>
+    <tspan fill="#CBD5D1">: </tspan>
+    <tspan fill="#34D399">"BUILDING"</tspan>
+    <tspan fill="#E2E8E5"> };</tspan>
+  </text>
+
+  <!-- Cursor -->
+  <rect x="1095" y="333" width="3" height="21" fill="#22C55E" filter="url(#greenGlow)"/>
+
+  <!-- Status bar -->
+  <rect x="15" y="384" width="1371" height="30" fill="#08100C"/>
+  <circle cx="35" cy="399" r="4" fill="#22C55E"/>
+  <text x="48" y="404" class="ui small" fill="#B7C9C0">main</text>
+  <text x="110" y="404" class="ui small" fill="#3C4E46">│</text>
+  <text x="128" y="404" class="ui small" fill="#B7C9C0">C++</text>
+  <text x="182" y="404" class="ui small" fill="#3C4E46">│</text>
+  <text x="200" y="404" class="ui small" fill="#B7C9C0">UTF-8</text>
+  <text x="270" y="404" class="ui small" fill="#3C4E46">│</text>
+  <text x="288" y="404" class="ui small" fill="#B7C9C0">spaces: 4</text>
+
+  <text x="1194" y="404" class="ui small" fill="#7B8E85">Ln 10, Col 32</text>
+  <text x="1310" y="404" class="ui small" fill="#22C55E">●</text>
+</svg>

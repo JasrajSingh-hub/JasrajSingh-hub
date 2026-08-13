@@ -1,264 +1,578 @@
-```markdown
+
 <div align="center">
 
-<!-- 🌸 HERO BANNER -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=220&section=header&text=Hey%20there,%20I'm%20%5BYOUR_NAME%5D&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,100:EF93C4&height=220&section=header&text=Hey%20there,%20I'm%20%5BYOUR_NAME%5D&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,100:FF69B4&height=220&section=header&text=Hey%20there,%20I'm%20%5BYOUR_NAME%5D&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="GitHub Header">
-</picture>
+<img
+src="./asset/aa.svg"
+width="100%"
+alt="Jasraj Singh Zoro Code Editor Banner"
+/>
 
 <br>
 
-<a href="https://github.com/%5BYOUR_USERNAME%5D">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=%5BYOUR_ROLE%5D;%5BYOUR_SPECIALIZATION%5D;%5BYOUR_CURRENT_FOCUS%5D;Building+%5BYOUR_PROJECT_TYPE%5D;Always+Learning+%7C+Always+Building" alt="Typing SVG">
-</a>
+<img
+src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=800&color=34D399&center=true&vCenter=true&width=800&lines=Computer+Science+Student;AI+%2B+Software+%2B+Game+Developer;Building+systems%2C+not+just+interfaces;C%2B%2B+%7C+Unreal+Engine+%7C+Python+%7C+Java"
+alt="Typing animation"
+/>
 
-<br><br>
+<br>
 
-<!-- 🌸 GITHUB BADGES -->
-
-<a href="https://github.com/%5BYOUR_USERNAME%5D?tab=followers">
-  <img src="https://img.shields.io/github/followers/%5BYOUR_USERNAME%5D?label=Followers&style=for-the-badge&color=EF93C4&labelColor=161616">
-</a>
-<a href="https://github.com/%5BYOUR_USERNAME%5D?tab=repositories">
-  <img src="https://img.shields.io/github/stars/%5BYOUR_USERNAME%5D?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=161616">
-</a>
-<img src="https://komarev.com/ghpvc/?username=%5BYOUR_USERNAME%5D&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views">
+<img src="https://img.shields.io/badge/CSE-030504?style=for-the-badge&logo=code&logoColor=34D399">
+<img src="https://img.shields.io/badge/AI-030504?style=for-the-badge&logo=probot&logoColor=34D399">
+<img src="https://img.shields.io/badge/SOFTWARE-030504?style=for-the-badge&logo=github&logoColor=34D399">
+<img src="https://img.shields.io/badge/GAME_DEV-030504?style=for-the-badge&logo=unrealengine&logoColor=34D399">
 
 </div>
 
 ---
 
-<!-- 👋 ABOUT ME -->
-
-<h2 align="center">🌸 About Me</h2>
-
-<table align="center">
+<table>
 <tr>
-<td width="65%" valign="middle">
 
-### Hey! I'm [YOUR_NAME] 👋
+<td width="22%" valign="top">
 
-I'm a **[YOUR_ROLE]** passionate about **[YOUR_MAIN_INTERESTS]**.
-
-- 🔭 Currently working on **[YOUR_CURRENT_PROJECT]**
-- 🌱 Currently learning **[YOUR_CURRENTLY_LEARNING]**
-- 💡 Interested in **[YOUR_INTERESTS]**
-- 🛠️ Building with **[YOUR_MAIN_TECHNOLOGIES]**
-- 🎯 Goal: **[YOUR_CURRENT_GOAL]**
-- ⚡ Fun fact: **[YOUR_FUN_FACT]**
-
-I enjoy turning ideas into real-world projects, experimenting with new technologies, and continuously improving my development skills.
+```text
+EXPLORER
+│
+├── 📁 about
+│   ├── me.md
+│   └── mindset.md
+│
+├── 📁 projects
+│   ├── medisign
+│   ├── delivery-game
+│   └── vitalguard
+│
+├── 📁 stack
+│   ├── languages
+│   ├── frameworks
+│   └── tools
+│
+└── 📁 contact
+    ├── linkedin
+    ├── instagram
+    └── email
+````
 
 <br>
 
-**" [YOUR_PERSONAL_MOTTO] "**
+```text
+STATUS
+│
+● ONLINE
+│
+├── BUILDING
+├── LEARNING
+└── EXPLORING
+```
 
 </td>
 
-<td width="35%" align="center">
+<td width="78%" valign="top">
 
-<img src="[YOUR_IMAGE_URL]" width="280" alt="[YOUR_NAME]">
+## `about/me.md`
+
+```yaml
+name: Jasraj Singh
+role: CSE Student + Developer
+
+focus:
+  - Artificial Intelligence
+  - Game Development
+  - Software Engineering
+  - Interactive Systems
+
+currently_learning:
+  - Unreal Engine C++
+  - Data Structures & Algorithms
+  - System Design
+  - AI Engineering
+
+philosophy:
+  - Learn by building
+  - Understand the system
+  - Break things
+  - Debug them
+  - Build better
+```
+
+I like building projects where the interesting part happens
+**behind the interface**.
+
+From vehicle physics and gameplay systems in Unreal Engine to
+AI-powered accessibility tools, I enjoy understanding how the
+pieces connect and then implementing them myself.
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-<!-- 🛠️ TECH STACK -->
+<div align="center">
 
-<h2 align="center">💻 Tech Stack</h2>
+## `~/current_workspace`
+
+</div>
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### `🎮 delivery-game/`
+
+**Physics-Based Delivery Game**
+
+```text
+ENGINE
+└── Unreal Engine
+
+SYSTEMS
+├── Vehicle Movement
+├── Steering
+├── Braking
+├── Collision
+├── Ground Detection
+├── Stability
+└── Cargo Physics
+
+LANGUAGE
+└── C++
+```
+
+> Building vehicle systems from the ground up instead of relying
+> entirely on premade vehicle behavior.
+
+<br>
+
+`STATUS :: IN DEVELOPMENT`
+
+</td>
+
+<td width="50%" valign="top">
+
+### `🤖 medisign/`
+
+**AI Accessibility System**
+
+```text
+CORE
+├── Artificial Intelligence
+├── NLP
+├── Voice Processing
+├── Accessibility
+└── Real-Time Interaction
+
+STACK
+└── Python + AI
+```
+
+> An AI-assisted system designed around reducing communication
+> barriers through intelligent interaction.
+
+<br>
+
+`STATUS :: PROJECT`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### `🛡️ vitalguard/`
+
+**Intelligent Healthcare Platform**
+
+```text
+BACKEND
+├── Node.js
+├── Express
+└── MongoDB
+
+SERVICES
+└── Firebase
+```
+
+> Exploring the intersection of software engineering,
+> intelligent systems and healthcare.
+
+<br>
+
+`STATUS :: PROJECT`
+
+</td>
+
+<td width="50%" valign="top">
+
+### `🧪 experiments/`
+
+**Things I'm exploring**
+
+```text
+experiments/
+├── Flutter
+├── Java
+├── Python
+├── Web
+├── AI
+└── Blockchain
+```
+
+> Smaller projects built to understand technologies through
+> implementation rather than theory alone.
+
+<br>
+
+`STATUS :: EXPERIMENTAL`
+
+</td>
+
+</tr>
+</table>
+
+---
 
 <div align="center">
+
+## `~/tech-stack`
 
 ### Languages
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,dart,html,css&theme=dark" alt="Programming Languages">
-</a>
+<img
+src="https://skillicons.dev/icons?i=cpp,java,python,dart,javascript,typescript,html,css&perline=8&theme=dark"
+alt="Programming Languages"
+/>
 
-### Frameworks & Development
+### Development
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flutter,tailwind&theme=dark" alt="Frameworks">
-</a>
+<img
+src="https://skillicons.dev/icons?i=unreal,flutter,nodejs,express,react,nextjs,tailwind&perline=7&theme=dark"
+alt="Development Technologies"
+/>
 
-### Tools & Technologies
+### Tools / Platforms
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,photoshop,docker,firebase,mongodb&theme=dark" alt="Tools and Technologies">
-</a>
-
-### AI / Game Development / Other
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=unreal,blender,arduino,vercel&theme=dark" alt="Other Technologies">
-</a>
+<img
+src="https://skillicons.dev/icons?i=git,github,mongodb,firebase,docker,vercel,vscode,visualstudio,figma,photoshop&perline=10&theme=dark"
+alt="Development Tools"
+/>
 
 </div>
 
 ---
 
-<!-- 📊 GITHUB STATS -->
+<table>
+<tr>
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<td width="50%" valign="top">
 
-<div align="center">
+## `system/status`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=%5BYOUR_USERNAME%5D&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=EF93C4&icon_color=FF69B4&text_color=FFFFFF&bg_color=0D1117" alt="GitHub Stats">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=%5BYOUR_USERNAME%5D&layout=compact&hide_border=true&langs_count=8&title_color=EF93C4&text_color=FFFFFF&bg_color=0D1117" alt="Top Languages">
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=%5BYOUR_USERNAME%5D&theme=dark&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=FFFFFF&background=0D1117" alt="GitHub Streak">
-
-</div>
-
----
-
-<!-- 📈 ACTIVITY GRAPH -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<div align="center">
-
-<a href="https://github.com/%5BYOUR_USERNAME%5D">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=%5BYOUR_USERNAME%5D&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=%5BYOUR_NAME%5D%27s%20Contribution%20Graph" width="95%" alt="Contribution Graph">
-</a>
-
-</div>
-
----
-
-<!-- 🐍 CONTRIBUTION SNAKE -->
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<div align="center">
-
-<!--
-To enable the contribution snake:
-1. Create .github/workflows/snake.yml
-2. Add the GitHub Action configuration
-3. Commit and push the workflow
--->
-
-<img src="https://raw.githubusercontent.com/%5BYOUR_USERNAME%5D/%5BYOUR_USERNAME%5D/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
-
-</div>
-
-<!--
-Example GitHub Action:
-
-name: Generate Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=EF93C4&color_dots=#161B22,#F8BBD0,#EF93C4,#FF69B4
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BUILD_DIR: dist
--->
-
----
-
-<!-- 🚀 FEATURED PROJECTS -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-<a href="https://github.com/%5BYOUR_USERNAME%5D/%5BYOUR_PROJECT_1%5D">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=%5BYOUR_USERNAME%5D&repo=%5BYOUR_PROJECT_1%5D&theme=dark&hide_border=true&title_color=EF93C4&icon_color=FF69B4" alt="Project 1">
-</a>
-
-<a href="https://github.com/%5BYOUR_USERNAME%5D/%5BYOUR_PROJECT_2%5D">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=%5BYOUR_USERNAME%5D&repo=%5BYOUR_PROJECT_2%5D&theme=dark&hide_border=true&title_color=EF93C4&icon_color=FF69B4" alt="Project 2">
-</a>
-
-</div>
-
----
-
-<!-- 🌐 CONNECT -->
-
-<h2 align="center">🌐 Let's Connect</h2>
-
-<div align="center">
-
-<a href="https://linkedin.com/in/%5BYOUR_LINKEDIN_USERNAME%5D">
-  <img src="https://img.shields.io/badge/LinkedIn-%5BYOUR_NAME%5D-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://x.com/%5BYOUR_X_USERNAME%5D">
-  <img src="https://img.shields.io/badge/X-%40%5BYOUR_X_USERNAME%5D-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-
-<a href="https://instagram.com/%5BYOUR_INSTAGRAM_USERNAME%5D">
-  <img src="https://img.shields.io/badge/Instagram-%40%5BYOUR_INSTAGRAM_USERNAME%5D-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<a href="https://tiktok.com/@%5BYOUR_TIKTOK_USERNAME%5D">
-  <img src="https://img.shields.io/badge/TikTok-%40%5BYOUR_TIKTOK_USERNAME%5D-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
-
-<a href="https://youtube.com/@%5BYOUR_YOUTUBE_USERNAME%5D">
-  <img src="https://img.shields.io/badge/YouTube-%5BYOUR_CHANNEL%5D-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-</a>
-
-<a href="mailto:%5BYOUR_EMAIL%5D">
-  <img src="https://img.shields.io/badge/Email-%5BYOUR_EMAIL%5D-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-</div>
-
----
-
-<!-- 💭 CURRENTLY -->
-
-<h2 align="center">💭 Currently</h2>
-
-<div align="center">
-
-| 🌱 Learning | 🔨 Building | 🎯 Exploring |
-|:---:|:---:|:---:|
-| [YOUR_CURRENT_LEARNING] | [YOUR_CURRENT_PROJECT] | [YOUR_CURRENT_EXPLORATION] |
-
-</div>
-
----
-
-<!-- 🌸 FOOTER -->
-
-<div align="center">
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=140&section=footer&animation=twinkling" width="100%" alt="Pink Footer">
-
-</div>
+```text
+┌───────────────────────────────────────┐
+│            SYSTEM STATUS              │
+├───────────────────────────────────────┤
+│                                       │
+│  BUILDING       [███████████████░░]   │
+│  LEARNING       [██████████████░░░░]  │
+│  EXPERIMENTING  [████████████████░░]  │
+│                                       │
+│  STATUS :: ONLINE                     │
+│  MODE   :: BUILD                      │
+│                                       │
+└───────────────────────────────────────┘
 ```
+
+</td>
+
+<td width="50%" valign="top">
+
+## `current/focus`
+
+```text
+01  Unreal Engine
+02  C++ Gameplay Systems
+03  Data Structures
+04  AI Engineering
+05  Software Architecture
+06  Building Real Projects
+```
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `github://terminal`
+
+</div>
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+```text
+$ git status
+
+On branch main
+
+Projects:
+  ● delivery-game
+  ● medisign
+  ● vitalguard
+
+State:
+  ready to build
+
+Next:
+  ship something useful
+```
+
+</td>
+
+<td width="50%" valign="top">
+
+```text
+$ git log --oneline
+
+learn → build
+build → debug
+debug → understand
+understand → improve
+
+> system initialized...
+> developer mode: ON
+```
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `~/github_stats`
+
+<br>
+
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=030504&color=A7F3D0&line=16A34A&point=34D399&area=true&hide_border=true&custom_title=github%20activity"
+width="95%"
+alt="GitHub Activity"
+/>
+
+<br><br>
+
+<img
+src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=030504&title_color=34D399&icon_color=16A34A&text_color=C7D2CC&rank_icon=github"
+width="48%"
+alt="GitHub Statistics"
+/>
+
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=030504&title_color=34D399&text_color=C7D2CC&langs_count=8"
+width="42%"
+alt="Top Languages"
+/>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/current_focus`
+
+</div>
+
+<table align="center">
+<tr>
+
+<td align="center" width="25%">
+
+### `01`
+
+🎮
+
+**UNREAL**
+
+```text
+C++
+Physics
+Gameplay
+Systems
+```
+
+</td>
+
+<td align="center" width="25%">
+
+### `02`
+
+🤖
+
+**AI**
+
+```text
+GenAI
+NLP
+Vision
+Automation
+```
+
+</td>
+
+<td align="center" width="25%">
+
+### `03`
+
+💻
+
+**CS**
+
+```text
+Java
+C++
+DSA
+Architecture
+```
+
+</td>
+
+<td align="center" width="25%">
+
+### `04`
+
+🧩
+
+**SOFTWARE**
+
+```text
+Backend
+Flutter
+Cloud
+Databases
+```
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `~/developer_profile`
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│  SPECIALIZATION                                             │
+│  ────────────────────────────────────────────────────────    │
+│                                                              │
+│  GAME SYSTEMS        ████████████████░░                     │
+│  AI / ML             ███████████████░░░                     │
+│  SOFTWARE            █████████████████░                     │
+│  WEB / BACKEND       ██████████████░░░░                     │
+│                                                              │
+│  CURRENT MODE : BUILD                                       │
+│  ENVIRONMENT  : UNREAL + VS CODE                            │
+│  CORE         : C++ / Python / Java                         │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/contact`
+
+<br>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-030504?style=for-the-badge&logo=github&logoColor=34D399">
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<img src="https://img.shields.io/badge/LinkedIn-030504?style=for-the-badge&logo=linkedin&logoColor=34D399">
+</a>
+
+<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+<img src="https://img.shields.io/badge/Instagram-030504?style=for-the-badge&logo=instagram&logoColor=34D399">
+</a>
+
+<a href="https://x.com/YOUR_X_USERNAME">
+<img src="https://img.shields.io/badge/X-030504?style=for-the-badge&logo=x&logoColor=34D399">
+</a>
+
+<a href="https://youtube.com/@YOUR_YOUTUBE_USERNAME">
+<img src="https://img.shields.io/badge/YouTube-030504?style=for-the-badge&logo=youtube&logoColor=34D399">
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-030504?style=for-the-badge&logo=gmail&logoColor=34D399">
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│   $ echo "BUILD → DEBUG → LEARN → REPEAT"                  │
+│                                                             │
+│   Jasraj Singh                                              │
+│   CSE • AI • SOFTWARE • GAME DEVELOPMENT                   │
+│                                                             │
+│   status: building                                         │
+│   mode  : relentless                                       │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+<br>
+
+<!-- Three-sword inspired footer lines -->
+
+<svg width="320" height="52" viewBox="0 0 320 52"
+  xmlns="http://www.w3.org/2000/svg">
+
+<line x1="20" y1="42" x2="250" y2="5"
+     stroke="#166534" stroke-width="3"/>
+
+<line x1="45" y1="47" x2="275" y2="10"
+     stroke="#22C55E" stroke-width="2"/>
+
+<line x1="70" y1="50" x2="300" y2="13"
+     stroke="#A7F3D0" stroke-width="1.5"/>
+
+</svg>
+
+<br>
+
+<img
+src="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,45:07120D,100:030504&height=110&section=footer&animation=twinkling"
+width="100%"
+alt="Footer"
+/>
+
+</div>
+
